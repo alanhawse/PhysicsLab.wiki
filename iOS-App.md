@@ -4,7 +4,7 @@
 2. http://itunesconnect.apple.com
 
 # How to release on Testflight
-1. Change the build number on the project settings screen 
+1. Change the build number on the Xcode project settings screen 
 2. Create an Archive Product->Archive
 3. Submit to App Store... 
 This will automatically submit the app for internal testing and will flow through onto the internal testers phones
