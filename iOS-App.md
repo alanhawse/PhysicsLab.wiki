@@ -1,7 +1,7 @@
 # Design
 # How to setup Testflight
-1. http://code.tutsplus.com/tutorials/ios-8-beta-testing-with-testflight--cms-22224
-2. http://itunesconnect.apple.com
+- http://code.tutsplus.com/tutorials/ios-8-beta-testing-with-testflight--cms-22224
+- http://itunesconnect.apple.com
 # How to release on Testflight
 1. Change the build number on the project settings screen 
 2. Create an Archive Product->Archive
