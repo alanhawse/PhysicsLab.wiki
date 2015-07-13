@@ -1,6 +1,6 @@
 Welcome to the PhysicsLab wiki!
 
-# Board
+# [Board](https://github.com/alanhawse/PhysicsLab/wiki/Board)
 # Firmware
 # iOS App
 ## Design 
