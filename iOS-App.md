@@ -1,6 +1,6 @@
 # Design
 # Icon
-0. Open Images.xcassets"
+0. Open "Images.xcassets"
 1. Click on the icon you need (for instance AppIcon)
 2. Figure out the required density.  On the Images.xcassets screen it will say the density of the icon needed e.g. "iPhone ... 29pt" means that it needs to be 29pts/inch
 3. Figure out the size.. it will be 1x or 2x or 3x or ... a 29pt/inch 2x image is 58x58 pixels
